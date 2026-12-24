@@ -174,7 +174,7 @@ Brushbox Property Management (Brisbane) is fictional, as are its staff, tenants,
 pnpm lint && pnpm typecheck
 pnpm test:unit                                                     # 95 passed
 pnpm test:e2e                                                      # 41 passed, 5 skipped locally (starts the site)
-BASE_URL=https://lettertray-inbox-assistant.vercel.app pnpm test:e2e   # live: see below
+BASE_URL=https://lettertray-inbox-assistant.vercel.app pnpm test:e2e   # 41 passed, 5 skipped live (24 Dec 2026)
 ```
 
 **Unit (95)** covers:
@@ -201,6 +201,8 @@ BASE_URL=https://lettertray-inbox-assistant.vercel.app pnpm test:e2e   # live: s
 - the API guards, robots and sitemap
 
 The 5 skips are by design: the API checks run once (desktop), and the phone-layout test runs on mobile only.
+
+**Lighthouse** (mobile, live site, 24 Dec 2026): 100 / 100 / 100 / 100 for performance, accessibility, best practices and SEO on all six pages (`/`, `/inbox`, `/try`, `/rules`, `/policy`, `/how-it-works`). Largest contentful paint 0.9–1.0 s, no layout shift.
 
 ---
 
