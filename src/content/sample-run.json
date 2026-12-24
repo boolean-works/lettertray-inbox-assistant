@@ -1,0 +1,99 @@
+{
+  "hero": {
+    "from": "Marco Ricci",
+    "subject": "URGENT water pouring through kitchen ceiling",
+    "received": "2027-02-08T23:31:00.000Z",
+    "text": "Hi, water is pouring through the kitchen ceiling around the light fitting. I think a pipe has burst in the roof. I've turned the water off at the mains but it's still coming through. Please call me on 0491 571 804.\n\nMarco",
+    "hits": [
+      {
+        "label": "Burst pipe or flooding",
+        "match": "water is pouring through",
+        "tier": "danger",
+        "suppressed": null
+      }
+    ],
+    "assignee": "tom",
+    "cc": [
+      "mia"
+    ],
+    "property": "House, Annerley",
+    "sla": {
+      "label": "Emergency: acknowledge within 15 minutes, any time",
+      "minutes": 15,
+      "businessHours": false,
+      "startedAt": "2027-02-08T23:31:00.000Z",
+      "dueAt": "2027-02-08T23:46:00.000Z"
+    },
+    "draft": "Hi Marco,\n\nThanks for telling us straight away. If it's safe, turn the water off at the mains and keep well away from any light fittings or power points near the water. If water is reaching anything electrical, or anyone is in danger, call 000 (policy 2.1).\n\nThis is an emergency repair (policy 2.2), and we're calling Brannock Plumbing & Gas, our nominated repairer, to attend. You can also call them directly on (07) 5550 0141 at any time (policy 2.3).\n\nTom will call you shortly to check you're OK and confirm who is coming.\n\nTom\nBrushbox Property Management\n(07) 5550 0100"
+  },
+  "measured": "2026-12-24",
+  "how": "scripts/sample-run.ts: the 33 sample emails parsed from .eml and run through the rules pipeline (no AI), compared with our own label for each. We wrote the emails, the labels and the rules.",
+  "emails": 33,
+  "arriveDuringDemo": 3,
+  "danger": {
+    "labelled": 3,
+    "escalated": 3,
+    "caught": 3,
+    "falseAlarms": 0
+  },
+  "emergencyRepairsNotDanger": 6,
+  "mentionedNotEscalated": [
+    {
+      "id": "04-no-hot-water",
+      "subject": "No hot water",
+      "what": [
+        "Gas leak (\"smell of gas\", negated)"
+      ]
+    },
+    {
+      "id": "18-gas-bill",
+      "subject": "Gas bill doubled",
+      "what": [
+        "Gas leak (\"smell gas\", negated)"
+      ]
+    }
+  ],
+  "category": {
+    "matched": 31,
+    "of": 33,
+    "misses": [
+      {
+        "id": "18-gas-bill",
+        "subject": "Gas bill doubled",
+        "rules": "general",
+        "label": "maintenance_routine"
+      },
+      {
+        "id": "24-meter-letter",
+        "subject": "Fwd: Water meter replacement",
+        "rules": "maintenance_routine",
+        "label": "general"
+      }
+    ]
+  },
+  "propertyFound": {
+    "matched": 29,
+    "of": 29,
+    "byText": 2
+  },
+  "byCategory": {
+    "maintenance_urgent": 9,
+    "maintenance_routine": 6,
+    "rent": 4,
+    "lease": 5,
+    "complaint": 3,
+    "spam": 4,
+    "general": 2
+  },
+  "drafts": {
+    "written": 29,
+    "citations": 46,
+    "citationsVerified": 46,
+    "flagged": 0
+  },
+  "triageMs": {
+    "median": 0.07,
+    "max": 0.1,
+    "where": "Node 24 on a MacBook, median of 25 runs per email"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "lettertray-inbox-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "css": "sass --no-source-map --style=compressed --quiet-deps --load-path=node_modules --silence-deprecation=import,global-builtin,color-functions src/styles/bootstrap.scss src/styles/bootstrap.gen.css",
+    "dev": "pnpm css && next dev",
+    "build": "pnpm css && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:unit": "tsx --test \"src/**/*.test.ts\"",
+    "test:e2e": "playwright test",
+    "samples": "tsx scripts/make-samples.ts",
+    "sample-run": "tsx scripts/sample-run.ts",
+    "shots": "tsx scripts/shots.ts"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "bootstrap": "5.3.9",
+    "imapflow": "2.15.2",
+    "next": "16.5.3",
+    "postal-mime": "4.3.0",
+    "react": "19.3.1",
+    "react-bootstrap": "2.10.10",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.3",
+    "sass": "1.109.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,9 @@
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+  esbuild: false
+  "@parcel/watcher": false
+  "@swc/core": false
+minimumReleaseAgeExclude:
+  - "@zone-eu/mailsplit@5.4.33"
+  - imapflow@2.15.2

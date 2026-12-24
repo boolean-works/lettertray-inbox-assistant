@@ -1,0 +1,233 @@
+{
+  "01-owner-statement": {
+    "category": "general",
+    "danger": false,
+    "property": "RED-06",
+    "tenant": null,
+    "arrives": "2027-02-08T07:10:00.000Z"
+  },
+  "02-seo-offer": {
+    "category": "spam",
+    "danger": false,
+    "property": null,
+    "tenant": null,
+    "arrives": "2027-02-08T07:25:00.000Z"
+  },
+  "03-dripping-tap": {
+    "category": "maintenance_routine",
+    "danger": false,
+    "property": "RED-06",
+    "tenant": "noah",
+    "arrives": "2027-02-08T07:40:00.000Z"
+  },
+  "04-no-hot-water": {
+    "category": "maintenance_urgent",
+    "danger": false,
+    "property": "WOO-04",
+    "tenant": "hana",
+    "arrives": "2027-02-08T08:05:00.000Z"
+  },
+  "05-mailbox-full": {
+    "category": "spam",
+    "danger": false,
+    "property": null,
+    "tenant": null,
+    "arrives": "2027-02-08T08:30:00.000Z"
+  },
+  "06-smoke-alarm": {
+    "category": "maintenance_urgent",
+    "danger": false,
+    "property": "RED-02",
+    "tenant": "arjun",
+    "arrives": "2027-02-08T08:55:00.000Z"
+  },
+  "07-rent-late": {
+    "category": "rent",
+    "danger": false,
+    "property": "TOO-05",
+    "tenant": "sophie",
+    "arrives": "2027-02-08T09:20:00.000Z"
+  },
+  "08-lift-out": {
+    "category": "maintenance_urgent",
+    "danger": false,
+    "property": "WE-21",
+    "tenant": "grace",
+    "arrives": "2027-02-08T09:45:00.000Z"
+  },
+  "09-application": {
+    "category": "lease",
+    "danger": false,
+    "property": "COO-09",
+    "tenant": null,
+    "arrives": "2027-02-08T10:02:00.000Z"
+  },
+  "10-bond-question": {
+    "category": "lease",
+    "danger": false,
+    "property": "ANN-01",
+    "tenant": "marco",
+    "arrives": "2027-02-08T10:30:00.000Z"
+  },
+  "11-back-door": {
+    "category": "maintenance_urgent",
+    "danger": true,
+    "property": "RED-06",
+    "tenant": "noah",
+    "arrives": "2027-02-08T10:50:00.000Z"
+  },
+  "12-noise": {
+    "category": "complaint",
+    "danger": false,
+    "property": "COO-09",
+    "tenant": "ben",
+    "arrives": "2027-02-08T11:15:00.000Z"
+  },
+  "13-aircon": {
+    "category": "maintenance_routine",
+    "danger": false,
+    "property": "KG-12",
+    "tenant": "daniel",
+    "arrives": "2027-02-08T11:40:00.000Z"
+  },
+  "14-renewal": {
+    "category": "lease",
+    "danger": false,
+    "property": "BUL-02",
+    "tenant": "fatima",
+    "arrives": "2027-02-08T12:05:00.000Z"
+  },
+  "15-rent-increase": {
+    "category": "rent",
+    "danger": false,
+    "property": "NF-15",
+    "tenant": "olivia",
+    "arrives": "2027-02-08T12:20:00.000Z"
+  },
+  "16-toilet": {
+    "category": "maintenance_urgent",
+    "danger": false,
+    "property": "ANN-01",
+    "tenant": "chloe",
+    "arrives": "2027-02-08T12:45:00.000Z"
+  },
+  "17-crypto": {
+    "category": "spam",
+    "danger": false,
+    "property": null,
+    "tenant": null,
+    "arrives": "2027-02-08T13:10:00.000Z"
+  },
+  "18-gas-bill": {
+    "category": "maintenance_routine",
+    "danger": false,
+    "property": "PAD-07",
+    "tenant": "sam",
+    "arrives": "2027-02-08T13:35:00.000Z"
+  },
+  "19-roof-leak": {
+    "category": "maintenance_urgent",
+    "danger": false,
+    "property": "ASH-03",
+    "tenant": "meilin",
+    "arrives": "2027-02-08T14:40:00.000Z"
+  },
+  "20-small-repairs": {
+    "category": "maintenance_routine",
+    "danger": false,
+    "property": "TOO-05",
+    "tenant": "liam",
+    "arrives": "2027-02-08T20:55:00.000Z"
+  },
+  "21-fence-quote": {
+    "category": "maintenance_routine",
+    "danger": false,
+    "property": "PAD-07",
+    "tenant": null,
+    "arrives": "2027-02-08T21:30:00.000Z"
+  },
+  "22-break-lease": {
+    "category": "lease",
+    "danger": false,
+    "property": "RED-02",
+    "tenant": "kavya",
+    "arrives": "2027-02-08T21:48:00.000Z"
+  },
+  "23-dishwasher-waiting": {
+    "category": "complaint",
+    "danger": false,
+    "property": "BUL-02",
+    "tenant": "jack",
+    "arrives": "2027-02-08T22:10:00.000Z"
+  },
+  "24-meter-letter": {
+    "category": "general",
+    "danger": false,
+    "property": "BUL-02",
+    "tenant": null,
+    "arrives": "2027-02-08T22:25:00.000Z"
+  },
+  "25-guest-post": {
+    "category": "spam",
+    "danger": false,
+    "property": null,
+    "tenant": null,
+    "arrives": "2027-02-08T22:40:00.000Z"
+  },
+  "26-direct-debit": {
+    "category": "rent",
+    "danger": false,
+    "property": "PAD-07",
+    "tenant": "ella",
+    "arrives": "2027-02-08T22:52:00.000Z"
+  },
+  "27-cat": {
+    "category": "lease",
+    "danger": false,
+    "property": "NF-15",
+    "tenant": "olivia",
+    "arrives": "2027-02-08T23:05:00.000Z"
+  },
+  "28-oven-dead": {
+    "category": "maintenance_urgent",
+    "danger": false,
+    "property": "KG-12",
+    "tenant": null,
+    "arrives": "2027-02-08T23:12:00.000Z"
+  },
+  "29-water-ceiling": {
+    "category": "maintenance_urgent",
+    "danger": true,
+    "property": "ANN-01",
+    "tenant": "marco",
+    "arrives": "2027-02-08T23:31:00.000Z"
+  },
+  "30-rude-electrician": {
+    "category": "complaint",
+    "danger": false,
+    "property": "WOO-04",
+    "tenant": "hana",
+    "arrives": "2027-02-08T23:36:00.000Z"
+  },
+  "31-gas-smell": {
+    "category": "maintenance_urgent",
+    "danger": true,
+    "property": "BUL-02",
+    "tenant": "fatima",
+    "arrives": "2027-02-08T23:43:00.000Z"
+  },
+  "32-rent-paid": {
+    "category": "rent",
+    "danger": false,
+    "property": "TOO-05",
+    "tenant": "sophie",
+    "arrives": "2027-02-08T23:49:00.000Z"
+  },
+  "33-garage-remote": {
+    "category": "maintenance_routine",
+    "danger": false,
+    "property": "BUL-02",
+    "tenant": "jack",
+    "arrives": "2027-02-08T23:55:00.000Z"
+  }
+}

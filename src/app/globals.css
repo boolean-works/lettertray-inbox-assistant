@@ -1,0 +1,92 @@
+@layer theme, base, bootstrap, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "../styles/bootstrap.gen.css" layer(bootstrap);
+@import "tailwindcss/utilities.css" layer(utilities);
+/* Bootstrap's class names that Tailwind would otherwise also generate from words in the source. */
+@source not inline("collapse invisible visible table container");
+
+@theme {
+  --color-ink: #1c1a29;
+  --color-muted: #59546a;
+  --color-jacaranda: #5b3fa0;
+  --color-jacaranda-50: #f1eef7;
+  --color-teal: #0e6466;
+  --color-poinciana: #b3261e;
+  --color-forest: #1e6e45;
+  --color-paper: #f6f4fa;
+  --color-line: #d9d3e6;
+}
+
+/* No Tailwind preflight here (Bootstrap's Reboot is the base), so give Tailwind's `border` utilities the palette's line colour instead of currentColor. */
+@layer base {
+  *, ::before, ::after { border-color: #d9d3e6; }
+}
+
+@layer components {
+  html { scroll-padding-top: 5rem; }
+  body { font-feature-settings: "ss01"; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, h4 { letter-spacing: -0.015em; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  .skip-link { position: absolute; left: -999px; top: .5rem; z-index: 50; background: #fff; padding: .75rem 1rem; border-radius: .5rem; }
+  .skip-link:focus { left: .5rem; }
+  .wrap { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: 1rem; }
+  @media (min-width: 640px) { .wrap { padding-inline: 1.5rem; } }
+  .muted { color: #59546a; }
+  .eyebrow { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #5b3fa0; font-weight: 500; }
+  .mono { font-family: var(--font-mono); }
+  .btn, .form-control, .form-select, .nav-link, .list-group-item-action, .accordion-button { min-height: 44px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; }
+  .form-check-input { width: 1.25rem; height: 1.25rem; margin-top: .125rem; }
+  .form-check { min-height: 44px; display: flex; align-items: center; gap: .5rem; padding-left: 0; }
+  .form-check .form-check-input { float: none; margin-left: 0; }
+  .nav-strip { display: flex; gap: .25rem; overflow-x: auto; scrollbar-width: none; }
+  .nav-strip::-webkit-scrollbar { display: none; }
+  .nav-strip .nav-link { white-space: nowrap; display: flex; align-items: center; color: #1c1a29; border-radius: .5rem; padding-inline: .75rem; }
+  .nav-strip .nav-link[aria-current="page"] { background: #efeaf8; color: #432c7c; font-weight: 600; }
+  .site-header { position: sticky; top: 0; z-index: 30; background: rgb(246 244 250 / .92); backdrop-filter: blur(8px); border-bottom: 1px solid #e2ddec; }
+  .logo-mark { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: .5rem; background: #5b3fa0; color: #fff; }
+  .chip { display: inline-flex; align-items: center; gap: .35rem; font-size: .8125rem; font-weight: 600; padding: .2rem .55rem; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+  .chip-overdue { background: #fbe9e7; color: #8f1d17; border-color: #f2c6c1; }
+  .chip-soon { background: #fdf0d5; color: #6e4300; border-color: #f2d79e; }
+  .chip-ok { background: #e7f3ec; color: #165536; border-color: #bfdfcc; }
+  .chip-none { background: #efedf3; color: #4b4760; }
+  .cat { display: inline-flex; align-items: center; gap: .35rem; font-size: .75rem; font-weight: 700; letter-spacing: .02em; padding: .2rem .5rem; border-radius: .375rem; white-space: nowrap; }
+  .cat-maintenance_urgent { background: #fde7d9; color: #8a3200; }
+  .cat-maintenance_routine { background: #e3f0f0; color: #0b4f51; }
+  .cat-rent { background: #e9f3e3; color: #2f5a14; }
+  .cat-lease { background: #ebe6f6; color: #432c7c; }
+  .cat-complaint { background: #fbe4ef; color: #8a1f4f; }
+  .cat-spam { background: #ecebef; color: #4b4760; }
+  .cat-general { background: #e8edf5; color: #2b4570; }
+  .cat-danger { background: #b3261e; color: #fff; }
+  mark.hit { background: #fde68a; color: inherit; padding: 0 .1em; border-radius: .2em; }
+  mark.hit-danger { background: #fecaca; outline: 1px solid #b3261e; }
+  mark.hit-off { background: #e5e7eb; text-decoration: line-through; text-decoration-color: #6b7280; }
+  code { color: #432c7c; }
+  .mail-body { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .975rem; line-height: 1.6; }
+  .inbox-grid { display: grid; gap: 1rem; }
+  @media (min-width: 1024px) { .inbox-grid { grid-template-columns: minmax(20rem, 26rem) minmax(0, 1fr); align-items: start; } }
+  @media (max-width: 1023.98px) { .inbox-grid[data-open="true"] .inbox-list { display: none; } .inbox-grid[data-open="false"] .inbox-detail { display: none; } }
+  .inbox-list .list-group-item { border-left-width: 4px; }
+  .inbox-list .list-group-item[data-danger="true"] { border-left-color: #b3261e; }
+  .inbox-list .list-group-item.active { background: #efeaf8; color: inherit; border-color: #d9d3e6; border-left-color: #5b3fa0; }
+  .inbox-list .list-group-item[data-danger="true"].active { border-left-color: #b3261e; }
+  .sticky-pane { position: sticky; top: 4.75rem; }
+  .queue-strip { display: flex; gap: .375rem; overflow-x: auto; padding-bottom: .25rem; scrollbar-width: thin; }
+  .queue-strip .btn { white-space: nowrap; }
+  .scroll-x { overflow-x: auto; position: relative; }
+  .grid-min > * { min-width: 0; }
+  .card { box-shadow: 0 1px 2px rgb(28 26 41 / .04); }
+  .alert-danger { --bs-alert-bg: #fbe9e7; --bs-alert-border-color: #e8a59f; --bs-alert-color: #6d1712; }
+  .demo-bar { background: #1c1a29; color: #f6f4fa; }
+  .demo-bar .btn-light { color: #1c1a29; }
+  .toast-stack { position: fixed; right: 1rem; bottom: 1rem; z-index: 60; display: grid; gap: .5rem; max-width: calc(100vw - 2rem); }
+  .policy-section:target { background: #fdf6dc; border-radius: .5rem; outline: 2px solid #e9c46a; outline-offset: 4px; }
+  .progress-bar.bg-success { background-color: #1e6e45; }
+  .progress-bar.bg-warning { background-color: #8a5300; }
+  .progress-bar.bg-danger { background-color: #b3261e; }
+  .hero-card { box-shadow: 0 20px 45px -20px rgb(67 44 124 / .35); }
+  .table { --bs-table-bg: transparent; }
+  .site-footer { border-top: 1px solid #e2ddec; }
+  a:focus-visible, button:focus-visible, .btn:focus-visible, [tabindex]:focus-visible { outline: 3px solid #5b3fa0; outline-offset: 2px; }
+}

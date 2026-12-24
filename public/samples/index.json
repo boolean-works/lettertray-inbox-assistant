@@ -1,0 +1,175 @@
+{
+  "demoStart": "2027-02-08T23:40:00.000Z",
+  "emails": [
+    {
+      "id": "01-owner-statement",
+      "file": "/samples/inbox/01-owner-statement.eml",
+      "arrives": "2027-02-08T07:10:00.000Z"
+    },
+    {
+      "id": "02-seo-offer",
+      "file": "/samples/inbox/02-seo-offer.eml",
+      "arrives": "2027-02-08T07:25:00.000Z"
+    },
+    {
+      "id": "03-dripping-tap",
+      "file": "/samples/inbox/03-dripping-tap.eml",
+      "arrives": "2027-02-08T07:40:00.000Z"
+    },
+    {
+      "id": "04-no-hot-water",
+      "file": "/samples/inbox/04-no-hot-water.eml",
+      "arrives": "2027-02-08T08:05:00.000Z"
+    },
+    {
+      "id": "05-mailbox-full",
+      "file": "/samples/inbox/05-mailbox-full.eml",
+      "arrives": "2027-02-08T08:30:00.000Z"
+    },
+    {
+      "id": "06-smoke-alarm",
+      "file": "/samples/inbox/06-smoke-alarm.eml",
+      "arrives": "2027-02-08T08:55:00.000Z"
+    },
+    {
+      "id": "07-rent-late",
+      "file": "/samples/inbox/07-rent-late.eml",
+      "arrives": "2027-02-08T09:20:00.000Z"
+    },
+    {
+      "id": "08-lift-out",
+      "file": "/samples/inbox/08-lift-out.eml",
+      "arrives": "2027-02-08T09:45:00.000Z"
+    },
+    {
+      "id": "09-application",
+      "file": "/samples/inbox/09-application.eml",
+      "arrives": "2027-02-08T10:02:00.000Z"
+    },
+    {
+      "id": "10-bond-question",
+      "file": "/samples/inbox/10-bond-question.eml",
+      "arrives": "2027-02-08T10:30:00.000Z"
+    },
+    {
+      "id": "11-back-door",
+      "file": "/samples/inbox/11-back-door.eml",
+      "arrives": "2027-02-08T10:50:00.000Z",
+      "handled": {
+        "by": "tom",
+        "at": "2027-02-08T10:58:00.000Z",
+        "note": "Tom (on call) rang Noah at 8:58 pm. Perrott Lock & Key secured the door at 9:40 pm; carpenter booked for the frame."
+      }
+    },
+    {
+      "id": "12-noise",
+      "file": "/samples/inbox/12-noise.eml",
+      "arrives": "2027-02-08T11:15:00.000Z"
+    },
+    {
+      "id": "13-aircon",
+      "file": "/samples/inbox/13-aircon.eml",
+      "arrives": "2027-02-08T11:40:00.000Z"
+    },
+    {
+      "id": "14-renewal",
+      "file": "/samples/inbox/14-renewal.eml",
+      "arrives": "2027-02-08T12:05:00.000Z"
+    },
+    {
+      "id": "15-rent-increase",
+      "file": "/samples/inbox/15-rent-increase.eml",
+      "arrives": "2027-02-08T12:20:00.000Z"
+    },
+    {
+      "id": "16-toilet",
+      "file": "/samples/inbox/16-toilet.eml",
+      "arrives": "2027-02-08T12:45:00.000Z"
+    },
+    {
+      "id": "17-crypto",
+      "file": "/samples/inbox/17-crypto.eml",
+      "arrives": "2027-02-08T13:10:00.000Z"
+    },
+    {
+      "id": "18-gas-bill",
+      "file": "/samples/inbox/18-gas-bill.eml",
+      "arrives": "2027-02-08T13:35:00.000Z"
+    },
+    {
+      "id": "19-roof-leak",
+      "file": "/samples/inbox/19-roof-leak.eml",
+      "arrives": "2027-02-08T14:40:00.000Z"
+    },
+    {
+      "id": "20-small-repairs",
+      "file": "/samples/inbox/20-small-repairs.eml",
+      "arrives": "2027-02-08T20:55:00.000Z"
+    },
+    {
+      "id": "21-fence-quote",
+      "file": "/samples/inbox/21-fence-quote.eml",
+      "arrives": "2027-02-08T21:30:00.000Z"
+    },
+    {
+      "id": "22-break-lease",
+      "file": "/samples/inbox/22-break-lease.eml",
+      "arrives": "2027-02-08T21:48:00.000Z"
+    },
+    {
+      "id": "23-dishwasher-waiting",
+      "file": "/samples/inbox/23-dishwasher-waiting.eml",
+      "arrives": "2027-02-08T22:10:00.000Z"
+    },
+    {
+      "id": "24-meter-letter",
+      "file": "/samples/inbox/24-meter-letter.eml",
+      "arrives": "2027-02-08T22:25:00.000Z"
+    },
+    {
+      "id": "25-guest-post",
+      "file": "/samples/inbox/25-guest-post.eml",
+      "arrives": "2027-02-08T22:40:00.000Z"
+    },
+    {
+      "id": "26-direct-debit",
+      "file": "/samples/inbox/26-direct-debit.eml",
+      "arrives": "2027-02-08T22:52:00.000Z"
+    },
+    {
+      "id": "27-cat",
+      "file": "/samples/inbox/27-cat.eml",
+      "arrives": "2027-02-08T23:05:00.000Z"
+    },
+    {
+      "id": "28-oven-dead",
+      "file": "/samples/inbox/28-oven-dead.eml",
+      "arrives": "2027-02-08T23:12:00.000Z"
+    },
+    {
+      "id": "29-water-ceiling",
+      "file": "/samples/inbox/29-water-ceiling.eml",
+      "arrives": "2027-02-08T23:31:00.000Z"
+    },
+    {
+      "id": "30-rude-electrician",
+      "file": "/samples/inbox/30-rude-electrician.eml",
+      "arrives": "2027-02-08T23:36:00.000Z"
+    },
+    {
+      "id": "31-gas-smell",
+      "file": "/samples/inbox/31-gas-smell.eml",
+      "arrives": "2027-02-08T23:43:00.000Z"
+    },
+    {
+      "id": "32-rent-paid",
+      "file": "/samples/inbox/32-rent-paid.eml",
+      "arrives": "2027-02-08T23:49:00.000Z"
+    },
+    {
+      "id": "33-garage-remote",
+      "file": "/samples/inbox/33-garage-remote.eml",
+      "arrives": "2027-02-08T23:55:00.000Z"
+    }
+  ]
+}

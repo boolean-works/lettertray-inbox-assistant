@@ -1,0 +1,79 @@
+// Bootstrap 5.3, compiled from source with Lettertray's theme and only the parts the app uses.
+// Output: bootstrap.gen.css (gitignored), imported into its own cascade layer by globals.css.
+
+$font-family-sans-serif: var(--font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: var(--font-display), var(--font-body), system-ui, sans-serif;
+$font-family-monospace: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+$headings-font-weight: 700;
+$headings-color: #1c1a29;
+
+$primary: #5b3fa0;   // jacaranda
+$secondary: #5d5875;
+$success: #1e6e45;
+$info: #0e6466;      // river teal
+$warning: #8a5300;   // wattle, dark enough for text
+$danger: #b3261e;    // poinciana
+$light: #f1eef7;
+$dark: #1c1a29;
+
+$body-bg: #f6f4fa;
+$body-color: #1c1a29;
+$body-secondary-color: #59546a;
+$border-color: #d9d3e6;
+$link-color: $primary;
+$link-hover-color: #432c7c;
+$min-contrast-ratio: 4.5;
+
+$border-radius: .5rem;
+$border-radius-sm: .375rem;
+$border-radius-lg: .75rem;
+$enable-shadows: false;
+$enable-dark-mode: false;
+$enable-negative-margins: false;
+
+$btn-padding-y: .625rem;
+$btn-padding-x: 1rem;
+$btn-font-weight: 600;
+$btn-padding-y-sm: .5rem;
+$input-padding-y: .625rem;
+$input-btn-focus-width: .25rem;
+$form-label-font-weight: 600;
+$card-border-color: #e2ddec;
+$card-cap-bg: #faf9fd;
+$list-group-item-padding-y: .875rem;
+$badge-font-weight: 600;
+$badge-padding-y: .4em;
+$badge-padding-x: .6em;
+$nav-pills-link-active-bg: $primary;
+$progress-height: .5rem;
+$toast-max-width: 380px;
+$modal-content-border-radius: .75rem;
+$accordion-button-active-bg: #efeaf8;
+$accordion-button-active-color: #1c1a29;
+
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/tables";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/button-group";
+@import "bootstrap/scss/nav";
+@import "bootstrap/scss/card";
+@import "bootstrap/scss/accordion";
+@import "bootstrap/scss/badge";
+@import "bootstrap/scss/alert";
+@import "bootstrap/scss/progress";
+@import "bootstrap/scss/list-group";
+@import "bootstrap/scss/close";
+@import "bootstrap/scss/toasts";
+@import "bootstrap/scss/modal";
+@import "bootstrap/scss/spinners";
+@import "bootstrap/scss/helpers";
